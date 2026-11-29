@@ -6,12 +6,6 @@
 
 Built by **HackHive** for the Education Track at the **10 Alytics Global Hackathon 2026**. The project connects **SDG 4: Quality Education** with **SDG 12: Responsible Consumption and Production**.
 
-## Team members
-
-1. Abdullah Md. Shah poran
-2. Sharmin Sultana
-3. Ayesha Sultana
-
 ## The problem
 
 Education budgets are often discussed at a national level, while the actual constraints live inside schools, colleges, technical institutes and universities. One area may need safe places for learners; another may have space but lack practical teaching, usable equipment or research capacity. At the same time, salaries and existing commitments cannot simply be redirected to new projects.
@@ -124,3 +118,9 @@ For real expenditure decisions, institutions and costs need authoritative review
 | `tests/` | Backend and end-to-end UI checks |
 
 **EduMesh supports a decision that an officer can inspect and challenge. The final decision remains human.**
+
+## Team members
+
+1. Abdullah Md. Shah poran
+2. Sharmin Sultana
+3. Ayesha Sultana
