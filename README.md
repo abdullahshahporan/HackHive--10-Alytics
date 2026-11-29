@@ -4,7 +4,13 @@
 
 **EduMesh AI** helps education planners turn a limited budget and local institution records into a clear, salary-protected investment plan. It shows **what to fund, what to defer, why the choice was made, and how other feasible choices compare**.
 
-Built by **HackHive — Team 10 Alytics** for the Education Track. The project connects **SDG 4: Quality Education** with **SDG 12: Responsible Consumption and Production**.
+Built by **HackHive** for the Education Track at the **10 Alytics Global Hackathon 2026**. The project connects **SDG 4: Quality Education** with **SDG 12: Responsible Consumption and Production**.
+
+## Team members
+
+1. Abdullah Md. Shah poran
+2. Sharmin Sultana
+3. Ayesha Sultana
 
 ## The problem
 
